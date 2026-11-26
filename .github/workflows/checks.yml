@@ -1,0 +1,14 @@
+name: Python checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check syntax
+        run: python -m compileall -q strategies experiments
+      - name: Check strategy behavior
+        run: python experiments/verify_variants.py

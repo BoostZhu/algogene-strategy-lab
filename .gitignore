@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*_console*.txt
+*_report_ax.txt
+run_evidence.json
+Course Materials/
+*.docx
+*.pdf

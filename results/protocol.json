@@ -1,0 +1,32 @@
+{
+  "start": "2021-01",
+  "end": "2025-12",
+  "data_interval": "1 min",
+  "initial_capital": 100000000,
+  "base_currency": "USD",
+  "leverage": 1.5,
+  "trade_cost": 0.001,
+  "risk_free_rate": 0.01,
+  "benchmark": "SPXUSD",
+  "instruments": [
+    "SPY",
+    "GLD"
+  ],
+  "enable_short_sell": true,
+  "position_netting": false,
+  "news_feed": false,
+  "weather_feed": false,
+  "economics_feed": false,
+  "purpose": "Historical mechanism analysis and bounded ablations; not unseen validation",
+  "primary_period": "2021-01 to 2025-12",
+  "confirmation_period": "2024-01 to 2025-12 for selected candidates",
+  "selection_rule": "Prefer improved return and Sharpe over original Hybrid; compare drawdown and observed exposure, and inspect annual stability. Do not select on total return alone.",
+  "forecast_reuse": "Date/last-close keyed exact GARCH forecasts from H1 capture; H0 cached must reproduce H0 before cached ablation conclusions. Final strategy computes forecasts normally.",
+  "audit_limitations": [
+    "Exposure is unweighted mean across accepted bulk callbacks, not calendar-time weighted.",
+    "Position disappearance by symbol misses same-callback close/reopen; unattributed exits must not be labeled confirmed stops.",
+    "Cash fraction means no holdings; it is different from uninvested capital fraction.",
+    "Fixed 15% entry allocation is an approximate exposure control, not equal-volatility matching.",
+    "Prior results for all years were already inspected; overlapping or restarted runs are not independent unseen samples."
+  ]
+}

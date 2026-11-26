@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "completed_platform_runs": 15,
+  "report_settings_checked_per_run": 12,
+  "all_reached_end_date": "2025-12-31",
+  "local_behavior_checks": 7,
+  "final_sources_match_manifest": true,
+  "delivered_sources_embed_historical_cache": false,
+  "original_Hybrid_and_cached_Hybrid_match": true,
+  "clean_export_and_H6_match": true
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "file": "strategies/adx_dual.py",
+    "sha256": "5df617843093acdc03a7799ad49378a1b65356260031fce6d243acfb2e21fc63"
+  },
+  {
+    "file": "strategies/kalman_rotation.py",
+    "sha256": "c489e122c67fa24905784b501e89923e9cef22c936f925ad79033ac7eaca0bfb"
+  },
+  {
+    "file": "strategies/momentum_rotation.py",
+    "sha256": "2c2c940e6c4044b3f7fe26e9d09814ab1772ff8d973d64d506a085c5715c4b70"
+  },
+  {
+    "file": "strategies/hybrid_original.py",
+    "sha256": "6ce226191bdf9a87047b30ab3f9c2fce2dfdb11f13538673c73d9ffdbab8a93a"
+  },
+  {
+    "file": "strategies/hybrid_improved.py",
+    "sha256": "baf9daa86d12cde7859d078554016721aa2eaf2be8bbba4f90713bc06e486e73"
+  },
+  {
+    "file": "strategies/kalman_atr.py",
+    "sha256": "eee5f6fde44b41ed4e925d636dd81706037022da9b17d6c05e45fded6ed88862"
+  },
+  {
+    "file": "strategies/kalman_cash.py",
+    "sha256": "abbfa2d7179c4a565c204fd3b299c4f15a142f6b3ad765a83227aaaf241e091a"
+  },
+  {
+    "file": "strategies/kalman_atr_cash.py",
+    "sha256": "3b6514a5cc2296c044d5056372e46e71feaf2a37739db41f776b42202f9f4eac"
+  },
+  {
+    "file": "strategies/kalman_low_exposure.py",
+    "sha256": "fe9409458ec81c600802071b7f3c41b59af77051a8078c37625f9559a37f5d08"
+  },
+  {
+    "file": "experiments/variants/H3_no_stop.py",
+    "sha256": "4b8c21c1eaf68bf91ae9abfc2ceafd302cfed372b8f9f4f8181988f26fcf2f2f"
+  },
+  {
+    "file": "experiments/variants/H4_atr_stop.py",
+    "sha256": "4649c7db7e96e48cd5660fb43a7e26ab77823b9d63396746c5b3b680135a7dfc"
+  },
+  {
+    "file": "experiments/variants/H5_no_rsi_no_stop.py",
+    "sha256": "9e2fc6e71e9b5b0532160cfdf271d0049b791be8bcfa8b1fe0655456cc6a359b"
+  },
+  {
+    "file": "experiments/variants/H1_no_rsi.py",
+    "sha256": "15034508c88e5430e934a21e53544e3129f9880198b1c68dc854f16b8394f48f"
+  },
+  {
+    "file": "experiments/variants/R2_atr_sizing.py",
+    "sha256": "eee5f6fde44b41ed4e925d636dd81706037022da9b17d6c05e45fded6ed88862"
+  },
+  {
+    "file": "experiments/variants/R1_low_exposure.py",
+    "sha256": "fe9409458ec81c600802071b7f3c41b59af77051a8078c37625f9559a37f5d08"
+  },
+  {
+    "file": "experiments/variants/R3_cash_filter.py",
+    "sha256": "abbfa2d7179c4a565c204fd3b299c4f15a142f6b3ad765a83227aaaf241e091a"
+  },
+  {
+    "file": "experiments/variants/H2_hysteresis.py",
+    "sha256": "b8290b9fb731c4ee6c51ac305e2d4338c1e614a89f7d7215a72750fc633e4399"
+  },
+  {
+    "file": "experiments/variants/R0_original.py",
+    "sha256": "222c7b64e27821e729b73d2adeaa90dd5c0b7ad39fae54482efece802b042756"
+  },
+  {
+    "file": "experiments/variants/H0_original.py",
+    "sha256": "ea0cd2d61f0f8b68adc03ccb4c3c2beb88896e162c046260b6b690b4d0f60747"
+  },
+  {
+    "file": "experiments/variants/R4_atr_cash.py",
+    "sha256": "9f71ad088df9302a1e14794b2ee1c0adf5c19a324e897371366331e165aa563a"
+  },
+  {
+    "file": "experiments/variants/H6_pure_no_stop.py",
+    "sha256": "a7618468d759ee150a99fbd1be592e538b23b17981dd3d493da222591f177e5b"
+  }
+]
